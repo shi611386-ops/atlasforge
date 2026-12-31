@@ -5,6 +5,8 @@ Slice a sprite sheet, trim transparent borders, pack one atlas, and export metad
 Built for indie devs who keep re-slicing sheets by hand: one command turns a grid sheet into an atlas plus
 Godot 4 `SpriteFrames`, Phaser 3 atlas JSON, and TexturePacker-compatible JSON.
 
+**[Download](https://shi611386-ops.itch.io/atlas-forge)** on itch.io (pay what you want, source is MIT and free here).
+
 ## Demo
 
 ![sheet on the left, packed atlas on the right](demo/preview.png)
